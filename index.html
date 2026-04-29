@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago | Engenharia de Software & Front-End</title>
+    <!-- Google Fonts: Bebas Neue para títulos e Instrument Sans para corpo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons para ícones leves e modernos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="progress-bar"></div>
+    <div id="cursor"></div>
+    <div id="cursor-dot"></div>
+    <div class="grid-bg"></div>
+
+    <nav>
+        <div class="logo">SANTIAGO</div>
+        <div class="nav-links">
+            <a href="#home">Início</a>
+            <a href="#about">Sobre</a>
+            <a href="#projects">Projetos</a>
+            <a href="#contact">Contato</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <h1 class="reveal">SANTIAGO</h1>
+            <div class="typewriter reveal" id="typewriter"></div>
+            <a href="https://github.com/andresmori" target="_blank" class="cta-github reveal">
+                <i data-lucide="github"></i> Ver GitHub
+            </a>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="about">
+            <div class="about-container">
+                <div class="profile-wrapper reveal">
+                    <div class="profile-placeholder">
+                        <img src="foto.png" alt="Santiago" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+                <div class="about-text reveal">
+                    <h2>BIO</h2>
+                    <p>Sou estudante de Engenharia de Software apaixonado por unir código, design e resolução de problemas para criar produtos que realmente impactam as pessoas.</p>
+                    <p>Meu foco principal é o desenvolvimento Front-End e a Qualidade de Software, garantindo que as aplicações sejam eficientes, acessíveis e sem falhas.</p>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-tag"><i data-lucide="code-2"></i> HTML5</div>
+                        <div class="skill-tag"><i data-lucide="palette"></i> CSS3</div>
+                        <div class="skill-tag"><i data-lucide="braces"></i> JavaScript</div>
+                        <div class="skill-tag"><i data-lucide="layers"></i> React</div>
+                        <div class="skill-tag"><i data-lucide="terminal"></i> Python</div>
+                        <div class="skill-tag"><i data-lucide="database"></i> SQL</div>
+                        <div class="skill-tag"><i data-lucide="smartphone"></i> Kotlin</div>
+                        <div class="skill-tag"><i data-lucide="figma"></i> Figma</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Projetos -->
+        <section id="projects">
+            <h2 class="section-title reveal">Destaques</h2>
+            <div class="projects-grid">
+                <!-- Projeto 1 -->
+                <div class="project-card reveal">
+                    <h3>Way Finder</h3>
+                    <p>Sistema de rotas focado em acessibilidade para pessoas com deficiência visual, garantindo autonomia nos trajetos de ônibus.</p>
+                    <div class="project-tags">
+                        <span class="p-tag">UX Research</span>
+                        <span class="p-tag">Prototipação</span>
+                    </div>
+                </div>
+                <!-- Projeto 2 -->
+                <div class="project-card reveal">
+                    <h3>Sonare</h3>
+                    <p>Dispositivo integrado com Machine Learning para escaneamento de produtos, retornando identificação e preço em tempo real.</p>
+                    <div class="project-tags">
+                        <span class="p-tag">Machine Learning</span>
+                        <span class="p-tag">Python</span>
+                    </div>
+                </div>
+                <!-- Projeto 3 -->
+                <div class="project-card reveal">
+                    <h3>ARAUÁ DESIGN</h3>
+                    <p>Desenvolvimento front-end focado em uma experiência visual limpa e design tipográfico avançado.</p>
+                    <div class="project-tags">
+                        <span class="p-tag">Front-End</span>
+                        <span class="p-tag">Typography</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contact">
+            <div class="contact-container reveal">
+                <h2 class="section-title">Diga Olá</h2>
+                <p>Gostou da apresentação? Deixe sua mensagem ou me envie um e-mail em: <strong>andresmori13@gmail.com</strong></p>
+                
+                <form id="contact-form">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu E-mail" required>
+                    <textarea rows="5" placeholder="Sua opinião sobre o portfólio" required></textarea>
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Santiago (andres_m). Todos os direitos reservados.</p>
+        <div class="social-links">
+            <a href="https://github.com/andresmori" target="_blank"><i data-lucide="github"></i></a>
+            <a href="#"><i data-lucide="linkedin"></i></a>
+            <a href="#"><i data-lucide="instagram"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        // Inicializar ícones Lucide
+        lucide.createIcons();
+
+        // Cursor Personalizado
+        const cursor = document.querySelector('#cursor');
+        const dot = document.querySelector('#cursor-dot');
+        
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+            dot.style.left = e.clientX + 'px';
+            dot.style.top = e.clientY + 'px';
+        });
+
+        // Efeito Hover no Cursor
+        const interactiveElements = document.querySelectorAll('a, button, .project-card, .skill-tag');
+        interactiveElements.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursor.style.transform = 'translate(-50%, -50%) scale(2.5)';
+                cursor.style.background = 'rgba(0, 245, 255, 0.1)';
+            });
+            el.addEventListener('mouseleave', () => {
+                cursor.style.transform = 'translate(-50%, -50%) scale(1)';
+                cursor.style.background = 'transparent';
+            });
+        });
+
+        // Progress Bar de Scroll
+        window.onscroll = () => {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        };
+
+        // Efeito Typewriter
+        const textElement = document.getElementById('typewriter');
+        const phrases = [
+            'Estudante de Engenharia de Software',
+            'Front-End Developer',
+            'Foco em Qualidade e UX',
+            'UI Designer'
+        ];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+            if (isDeleting) {
+                textElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                textElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 50 : 100;
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                isDeleting = true;
+                typeSpeed = 2000; // Pausa no final da frase
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+        type();
+
+        // Intersection Observer para revelar seções
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Form Submit
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Obrigado pelo feedback, Santiago recebeu sua mensagem!');
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>
